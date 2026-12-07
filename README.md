@@ -40,13 +40,32 @@ The menu grows as you play. Burgers can have cheese, lettuce, tomato, bacon, pic
 
 A slice of cheese flops over your finger when you pick it up, then drapes itself over the patty. Burgers wobble if you rush them to the counter. Patties shrink and brown in bubbling fat, and the spatula turns them halfway through. Ketchup and mustard go wherever you squeeze them.
 
+Every fry is its own piece. They roll around in the oil, tumble out when you tip the basket and settle into a pile. Then you shake salt over them and fill a box.
+
 <table>
   <tr>
     <td width="50%"><img src="images/physics.png" alt="Carrying a slice of cheese while the spatula turns a patty"></td>
-    <td width="50%"><img src="images/night.png" alt="The diner at night, lit by lamps, with a trophy shelf, a chandelier and a lemon tree"></td>
+    <td width="50%"><img src="images/fries.png" alt="Fries tumbling out of a tipped basket into the warmer"></td>
   </tr>
   <tr>
     <td align="center">Carrying cheese while a patty is turned</td>
+    <td align="center">Tipping out a basket of fries</td>
+  </tr>
+</table>
+
+## Made for this console
+
+Now and then the fat on the griddle catches fire. Blow into the microphone and it's out. The same goes for the candles when it's somebody's birthday. There's always a button for it too.
+
+Take a picture with the camera and hang it in a frame on the diner's wall. Trade the Play Coins you earn by walking for coins or double tips. Close the console for the night and there will be tips in the jar in the morning. The small light next to the screen glows orange when something is about to burn. If you like, you can pour the drinks yourself by tipping the console and stopping at the line.
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/birthday.png" alt="A birthday cake with lit candles on the counter, and a fire on the griddle"></td>
+    <td width="50%"><img src="images/night.png" alt="The diner at night, lit by lamps, with a trophy shelf, a chandelier and a lemon tree"></td>
+  </tr>
+  <tr>
+    <td align="center">A birthday and a fire at the same time</td>
     <td align="center">Late in the evening, with a few prizes on show</td>
   </tr>
 </table>
@@ -110,7 +129,7 @@ All of them: 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. On the models
 
 ### What it uses the internet for
 
-Two things, and you can switch both off in Settings. Updates come from this page. For the real weather, the game asks [GeoJS](https://www.geojs.io/) or [ipwho.is](https://ipwho.is/) roughly where the console is, then asks [Open-Meteo](https://open-meteo.com/) for the weather there. It has no accounts and collects no statistics.
+Two things, and you can switch both off in Settings. Updates come from this page. For the real weather, the game asks [GeoJS](https://www.geojs.io/) or [ipwho.is](https://ipwho.is/) roughly where the console is, then asks [Open-Meteo](https://open-meteo.com/) for the weather there. It has no accounts and collects no statistics. Photos you take stay on the SD card, and the microphone only listens for a blow. Nothing is recorded.
 
 ## Credits
 
