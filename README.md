@@ -26,7 +26,7 @@
 
 ## Running the diner
 
-You start with a griddle, some buns and one hungry customer. Put a patty on, wait for the star, get it onto the bun and hand it over. A few shifts later you're also pouring sodas, watching the fryer and trying to remember who wanted the bacon.
+You start with a griddle, some buns and one hungry customer. Put a patty on, wait for the star, get it onto the bun, put the top on and hand it over. A few shifts later you're also pouring sodas, watching the fryer and trying to remember who wanted the bacon.
 
 The diner has 30 shifts with up to three stars each. Coins buy a bigger griddle, a second fryer basket, a milkshake machine and new decorations. Open All Day has no last customer: it goes on until too many people have walked out.
 
@@ -34,7 +34,7 @@ The diner has 30 shifts with up to three stars each. Coins buy a bigger griddle,
   <img src="images/menu.png" alt="Burgers, a hot dog, fries, onion rings, a soda and a milkshake" width="92%">
 </p>
 
-The menu grows as you play. Burgers can have cheese, lettuce, tomato, bacon, pickles, onion, ketchup and mustard, with one patty or two. Hot dogs, fries, onion rings, three sodas and three milkshakes join in along the way. You can also put together a burger of your own and name it, and customers will start asking for it.
+The menu grows as you play. Burgers can have cheese, lettuce, tomato, bacon, pickles, onion, ketchup and mustard, with one patty or two. Hot dogs take all of those too. Fries, onion rings, three sodas and three milkshakes join in along the way. You can also put together a burger of your own and name it, and customers will start asking for it.
 
 ## Food that behaves like food
 
@@ -69,6 +69,16 @@ Take a picture with the camera and hang it in a frame on the diner's wall. Trade
     <td align="center">Late in the evening, with a few prizes on show</td>
   </tr>
 </table>
+
+## Two cooks
+
+Two consoles close to each other can run one diner. One of you opens a kitchen, the other joins it, and you share the griddle, the fryer, the drinks and the orders. It works without a router or the internet. Both consoles need the game.
+
+<p align="center">
+  <img src="images/together.png" alt="A kitchen with two cooks: a name tag shows what the other one is doing" width="60%">
+</p>
+
+When you meet, you also swap the burgers you each made and named, and your customers start asking for your friend's. If you switch on StreetPass, walking past somebody else who plays does the same.
 
 ## More to do
 
@@ -125,11 +135,11 @@ You only have to do this once. The game looks for new versions here when it star
 
 ### Which consoles?
 
-All of them: 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. On the models with smaller screens, the larger text is already on. The game was made on a New 3DS XL, and the older models have only been checked in an emulator so far. If something runs badly on yours, please [open an issue](https://github.com/ShadowsDistant/sizzle-and-fizz/issues).
+All of them: 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. On the models with smaller screens, the larger text is already on. The game was made on a New 3DS XL, and the older models have only been checked in an emulator so far. Cooking together and StreetPass haven't been tried on real consoles yet either. If something doesn't work on yours, please [open an issue](https://github.com/ShadowsDistant/sizzle-and-fizz/issues).
 
 ### What it uses the internet for
 
-Two things, and you can switch both off in Settings. Updates come from this page. For the real weather, the game asks [GeoJS](https://www.geojs.io/) or [ipwho.is](https://ipwho.is/) roughly where the console is, then asks [Open-Meteo](https://open-meteo.com/) for the weather there. It has no accounts and collects no statistics. Photos you take stay on the SD card, and the microphone only listens for a blow. Nothing is recorded.
+Two things, and you can switch both off in Settings. Updates come from this page. For the real weather, the game asks [GeoJS](https://www.geojs.io/) or [ipwho.is](https://ipwho.is/) roughly where the console is, then asks [Open-Meteo](https://open-meteo.com/) for the weather there. It has no accounts and collects no statistics. Cooking together goes straight from one console to the other, and each sees the other's name. StreetPass is off until you switch it on. It sends your burger and your console's name. Photos you take stay on the SD card, and the microphone only listens for a blow. Nothing is recorded.
 
 ## Credits
 
