@@ -1,10 +1,10 @@
-# Licences
+# Credits and licenses
 
 Sizzle & Fizz contains the following work by other people. Thank you, all of you.
 
 ## libctru, citro3d and citro2d
 
-By the devkitPro team and contributors (<https://github.com/devkitPro>), under the zlib licence:
+By the devkitPro team and contributors (<https://github.com/devkitPro>), under the zlib license:
 
 ```text
   This software is provided 'as-is', without any express or implied
@@ -26,7 +26,7 @@ By the devkitPro team and contributors (<https://github.com/devkitPro>), under t
 
 ## zlib
 
-By Jean-loup Gailly and Mark Adler, under the same licence as above.
+By Jean-loup Gailly and Mark Adler, under the same license as above.
 
 ## curl
 
@@ -347,6 +347,10 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
+
+## Rokkitt and Saira Extra Condensed
+
+The names on the drinks were drawn with these, by the Rokkitt Project Authors and the Saira Project Authors. Both are under the SIL Open Font License 1.1, as above.
 
 ## Sounds, music, surfaces and people
 

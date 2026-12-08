@@ -9,9 +9,9 @@ Sizzle & Fizz is a cooking game for the Nintendo 3DS and 2DS. Orders come in on 
 </p>
 
 <p align="center">
-  <img src="images/shift.webp" alt="A shift at the Burger Diner: three customers at the counter, one of them with birthday balloons. Below, the soda fountain, the milkshake machine and the fryer" width="32%">
+  <img src="images/shift.webp" alt="A shift at the Burger Diner: four customers at the counter, one of them with birthday balloons. Below, burgers on their plates and patties on the griddle" width="32%">
   <img src="images/tower.webp" alt="Burger tower: 17 layers high, and a spatula swings the next one over it" width="32%">
-  <img src="images/physics.webp" alt="Carrying a slice of cheese while the spatula turns a patty" width="32%">
+  <img src="images/fountain.webp" alt="Filling a cup with orange soda and ice at the fountain, up to the line" width="32%">
 </p>
 
 ## Install
@@ -46,11 +46,15 @@ A slice of cheese flops over your finger when you pick it up, then drapes itself
 
 Every fry is its own piece. They roll around in the oil, tumble out when you tip the basket and settle into a pile. Then you shake salt over them and fill a box.
 
+Sodas come from the fountain. Hold the cup on the lever, let go at the line, and drop in some ice if you like.
+
+Customers chat, check their phones and dress for the season while they wait. They also notice what you give them. Too much salt, half a cup of cola or a patty that was on too long, and they'll say so. They tell you when it's just right, too.
+
 ## Made for this console
 
 Now and then the fat on the griddle catches fire. Blow into the microphone and it's out. The same goes for the candles when it's somebody's birthday. There's always a button for it too.
 
-Take a picture with the camera and hang it in a frame on the diner's wall. Trade the Play Coins you earn by walking for coins or double tips. Close the console for the night and there will be tips in the jar in the morning. The small light next to the screen glows orange when something is about to burn. If you like, you can pour the drinks yourself by tipping the console and stopping at the line.
+Take a picture with the camera and hang it in a frame on the diner's wall. Trade the Play Coins you earn by walking for coins or double tips. Close the console for the night and there will be tips in the jar in the morning. The small light next to the screen glows orange when something is about to burn.
 
 <p align="center">
   <img src="images/fries.webp" alt="Fries tumbling out of a tipped basket into the warmer" width="32%">
@@ -68,7 +72,7 @@ When you meet, you also swap the burgers you each made and named, and your custo
 
 In Burger tower, a spatula swings layers over a burger and you let them go. Aim badly and the pile starts to tip. If you're quick, you can tilt the console the other way and save it.
 
-Just cook is the same kitchen without a clock or coins, and nothing burns. Make whatever you like.
+Just cook is the same kitchen without a clock or coins. Food takes much longer to burn there, so make whatever you like.
 
 There are 32 trophies to win. Some of them come with decorations you can't buy. My book keeps track of those, the 34 dishes you can serve and a new goal every day.
 
@@ -77,9 +81,9 @@ There are 32 trophies to win. Some of them come with decorations you can't buy. 
 The diner keeps up with the calendar. It decorates itself for eight holidays, the street outside changes with the seasons, and the weather in the windows can be the real weather where you are.
 
 <p align="center">
-  <img src="images/night.webp" alt="The diner at night, lit by lamps, with a trophy shelf, a chandelier and a lemon tree" width="32%">
-  <img src="images/halloween.webp" alt="The diner at Halloween" width="32%">
-  <img src="images/winter.webp" alt="The diner in December, snow outside" width="32%">
+  <img src="images/night.webp" alt="The diner at night, with a trophy shelf, a chandelier and a lemon tree" width="32%">
+  <img src="images/halloween.webp" alt="The diner at Halloween, with a ghost, a pumpkin and a customer in a skeleton shirt" width="32%">
+  <img src="images/winter.webp" alt="The diner in December, with a Christmas tree and customers in scarves" width="32%">
 </p>
 
 ## Buttons
@@ -104,13 +108,15 @@ Cooking together goes straight from one console to the other, and each sees the 
 
 **FBI says the download failed.** Check the date and time in System Settings, then try again. If the code still won't work, use the .cia link above.
 
+**The game doesn't find updates.** Versions 0.7.0 to 0.9.1 often couldn't, even on good Wi-Fi. Install the newest version once with the code above. You keep your progress, and it updates itself from then on.
+
 **Where is my progress?** In `/3ds/sizzlefizz/` on the SD card. Deleting the game from the HOME Menu leaves it there, so you can reinstall and carry on.
 
 **Something else.** [Open an issue](https://github.com/Halyard-Interactive/sizzle-and-fizz/issues) and say which console you have, what you were doing, and the version shown on the title screen.
 
 ## Credits
 
-The sounds are real recordings shared as CC0 by members of [freesound.org](https://freesound.org/) and by [Kenney](https://kenney.nl/). The music is by Rafael Krux, Brian Boyko, Bryan Teoh, Cleyton Kauffman and Joth, also CC0. Weather data comes from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). The lettering is Fredoka, and some surfaces are from [Poly Haven](https://polyhaven.com/). Libraries and licenses are listed in [LICENSES.md](LICENSES.md).
+The sounds are real recordings shared as CC0 by members of [freesound.org](https://freesound.org/) and by [Kenney](https://kenney.nl/). The music is by Rafael Krux, Brian Boyko, Bryan Teoh, Cleyton Kauffman and Joth, also CC0. Weather data comes from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0). The lettering is Fredoka, with Rokkitt and Saira on the drinks, and some surfaces are from [Poly Haven](https://polyhaven.com/). Libraries and licenses are listed in [CREDITS.md](CREDITS.md).
 
 ---
 
