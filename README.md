@@ -3,9 +3,9 @@
 Sizzle & Fizz is a cooking game for the Nintendo 3DS and 2DS. Orders come in on the top screen, and you cook them on the touch screen. It's free, with no ads and nothing to buy with real money.
 
 <p align="center">
-  <a href="https://github.com/ShadowsDistant/sizzle-and-fizz/releases/latest/download/sizzlefizz.cia">Download</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Halyard-Interactive/sizzle-and-fizz/releases/latest/download/sizzlefizz.cia">Download</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ShadowsDistant/sizzle-and-fizz/releases">What's new</a>
+  <a href="https://github.com/Halyard-Interactive/sizzle-and-fizz/releases">What's new</a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ You need a 3DS or 2DS with [custom firmware](https://3ds.hacks.guide) and [FBI](
 2. Point the camera at the code on this page.
 3. Press A when FBI asks. The game appears on the HOME Menu.
 
-The code always installs the newest version. Without a camera, copy [sizzlefizz.cia](https://github.com/ShadowsDistant/sizzle-and-fizz/releases/latest/download/sizzlefizz.cia) to the SD card and install it from FBI's SD menu.
+The code always installs the newest version. Without a camera, copy [sizzlefizz.cia](https://github.com/Halyard-Interactive/sizzle-and-fizz/releases/latest/download/sizzlefizz.cia) to the SD card and install it from FBI's SD menu.
 
 After that, the game updates itself. It looks for a new release here when it starts, downloads what changed in the background, and asks before it restarts. Settings has a switch for that.
 
@@ -92,7 +92,7 @@ Settings has a slower or faster clock, bigger text, a left-handed kitchen and a 
 
 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL and New 2DS XL. The 3D slider adds depth to the diner on the models that have one. On the models with smaller screens, the larger text is already on.
 
-The game was made on a New 3DS XL, and the older models have only been checked in an emulator so far. Cooking together and StreetPass haven't been tried on real consoles yet either. If something doesn't work on yours, please [open an issue](https://github.com/ShadowsDistant/sizzle-and-fizz/issues).
+The game was made on a New 3DS XL, and the older models have only been checked in an emulator so far. Cooking together and StreetPass haven't been tried on real consoles yet either. If something doesn't work on yours, please [open an issue](https://github.com/Halyard-Interactive/sizzle-and-fizz/issues).
 
 ## What it uses the internet for
 
@@ -106,7 +106,7 @@ Cooking together goes straight from one console to the other, and each sees the 
 
 **Where is my progress?** In `/3ds/sizzlefizz/` on the SD card. Deleting the game from the HOME Menu leaves it there, so you can reinstall and carry on.
 
-**Something else.** [Open an issue](https://github.com/ShadowsDistant/sizzle-and-fizz/issues) and say which console you have, what you were doing, and the version shown on the title screen.
+**Something else.** [Open an issue](https://github.com/Halyard-Interactive/sizzle-and-fizz/issues) and say which console you have, what you were doing, and the version shown on the title screen.
 
 ## Credits
 
@@ -114,6 +114,6 @@ The sounds are real recordings shared as CC0 by members of [freesound.org](https
 
 ---
 
-Made by Halyard Interactive, who also make [Deeds & Dice](https://github.com/ShadowsDistant/deeds-and-dice) and [Popcorn & Play](https://github.com/ShadowsDistant/popcorn-and-play).
+Made by Halyard Interactive, who also make [Deeds & Dice](https://github.com/Halyard-Interactive/deeds-and-dice) and [Popcorn & Play](https://github.com/Halyard-Interactive/popcorn-and-play).
 
 This is homebrew. Nintendo didn't make it and has nothing to do with it.
